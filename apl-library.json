@@ -1,20 +1,20 @@
 {
-  "name": "hbreader",
-  "package": "hbreader",
-  "version": "1.0.0",
-  "title": "مكتبة hbreader — مكتبة hbreader للغة APL للغة APL",
-  "description": "مكتبة hbreader للغة APL. كلمات عربية للغة APL تلف حزمة hbreader.",
-  "entry": "hbreader_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hbreader"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hbreader"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hbreader"
+ "name": "hbreader",
+ "package": "hbreader",
+ "version": "1.0.0",
+ "title": "مكتبة hbreader للغة APL",
+ "description": "مكتبة hbreader للغة APL. كلمات عربية للغة APL تلف حزمة hbreader.",
+ "entry": "hbreader_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hbreader"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hbreader"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hbreader"
 }
