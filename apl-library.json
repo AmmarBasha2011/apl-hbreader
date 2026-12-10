@@ -3,7 +3,7 @@
  "package": "hbreader",
  "version": "1.0.0",
  "title": "مكتبة hbreader للغة APL",
- "description": "مكتبة hbreader للغة APL. كلمات عربية للغة APL تلف حزمة hbreader.",
+ "description": "قراءة الملفات والروابط والنصوص بأداة واحدة بأسماء عربية: كشف النوع وتحديد المصدر.",
  "entry": "hbreader_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
