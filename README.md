@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة hbreader للغة APL
 
 مكتبة hbreader للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hbreader`.
